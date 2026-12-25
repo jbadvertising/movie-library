@@ -148,6 +148,10 @@ h1{font-size:1.35rem;font-weight:800;letter-spacing:-.02em;line-height:1.1;margi
 }
 .wish-field input::placeholder{color:var(--ink3)}
 .wish-field input:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(125,179,232,.2)}
+.wish-results{display:grid;gap:6px;margin-top:8px}
+.wish-result{display:flex;gap:10px;align-items:center;text-align:left;width:100%;padding:6px;border:1px solid var(--border,#333);border-radius:10px;background:transparent;color:inherit;cursor:pointer}
+.wish-result img{width:34px;height:51px;object-fit:cover;border-radius:5px}
+.wish-result .wr-t{font-weight:700}.wish-result .wr-y{opacity:.7;font-size:.88rem}
 .wish-form-error{margin:12px 0 0;color:var(--warn-ink);font-weight:600;font-size:.92rem}
 .wish-form-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:16px;flex-wrap:wrap}
 @media (max-width:480px){
@@ -484,7 +488,8 @@ footer{margin-top:46px;padding-top:16px;border-top:1px solid var(--line);color:v
       <div class="wish-fields">
         <div class="wish-field">
           <label for="wish-title">Title</label>
-          <input id="wish-title" type="text" maxlength="200" placeholder="e.g. John Wick: Chapter 4" autocomplete="off" required>
+          <input id="wish-title" type="text" maxlength="200" placeholder="Search TMDB, e.g. John Wick" autocomplete="off" required>
+          <div class="wish-results" id="wish-results"></div>
         </div>
         <div class="wish-field">
           <label for="wish-year">Year <span class="opt">(optional)</span></label>
@@ -495,6 +500,10 @@ footer{margin-top:46px;padding-top:16px;border-top:1px solid var(--line);color:v
           <input id="wish-reason" type="text" maxlength="140" placeholder="e.g. Completes the series" autocomplete="off">
         </div>
       </div>
+      <div class="wish-field full" id="wish-token-field" hidden>
+          <label for="wish-token">TMDB API token <span class="opt">(saved in this browser only, never uploaded)</span></label>
+          <input id="wish-token" type="password" placeholder="Paste your TMDB read access token or API key" autocomplete="off">
+        </div>
       <p class="wish-form-error" id="wish-form-error" role="alert" hidden></p>
       <div class="wish-form-actions">
         <button class="wish-btn" id="wish-form-cancel" type="button">Cancel</button>
@@ -1174,7 +1183,8 @@ wishForm.addEventListener('submit',function(e){
     return ownedTitle===norm&&(!year||!m.year||m.year===year);
   });
   if(owned){formError('“'+title+'” is already in your library.');return;}
-  wishlist.push({title:title,year:year,reason:reason,poster:'',backdrop:'',overview:'',rating:null});
+  var sel=(window.__wishSel&&window.__wishSel.title===title)?window.__wishSel:{};
+  wishlist.push({title:title,year:year||sel.year||null,reason:reason,poster:sel.poster||'',backdrop:sel.backdrop||'',overview:sel.overview||'',rating:(sel.rating!==undefined?sel.rating:null)});
   var addedIndex=wishlist.length-1;
   renderWishlist(addedIndex);
   closeWishForm();
@@ -1189,6 +1199,54 @@ wishForm.addEventListener('submit',function(e){
     },2600);
   }
 });
+
+
+/* ---------- TMDB search for wishlist add ---------- */
+(function(){
+  var input=document.getElementById('wish-title');
+  var results=document.getElementById('wish-results');
+  var tokenField=document.getElementById('wish-token-field');
+  var tokenInput=document.getElementById('wish-token');
+  var timer=null;
+  function token(){ try{return window.localStorage.getItem('tmdb-token')||'';}catch(e){return '';} }
+  tokenInput.addEventListener('change',function(){
+    try{window.localStorage.setItem('tmdb-token',tokenInput.value.trim());}catch(e){}
+    tokenField.hidden=true; doSearch();
+  });
+  input.addEventListener('input',function(){
+    window.__wishSel=null;
+    clearTimeout(timer); timer=setTimeout(doSearch,350);
+  });
+  function doSearch(){
+    var q=input.value.trim();
+    if(q.length<2){results.innerHTML='';return;}
+    var t=token();
+    if(!t){tokenField.hidden=false;results.innerHTML='<p class="wr-y">Paste your TMDB token below once to enable search.</p>';return;}
+    var url='https://api.themoviedb.org/3/search/movie?query='+encodeURIComponent(q)+'&include_adult=false';
+    var opts={headers:{accept:'application/json'}};
+    if(t.length>40){opts.headers.Authorization='Bearer '+t;}else{url+='&api_key='+encodeURIComponent(t);}
+    fetch(url,opts).then(function(r){return r.json();}).then(function(d){
+      var list=(d.results||[]).slice(0,6);
+      results.innerHTML=list.map(function(m,i){
+        var y=(m.release_date||'').slice(0,4);
+        var img=m.poster_path?'<img src="https://image.tmdb.org/t/p/w92'+m.poster_path+'" alt="">':'';
+        return '<button type="button" class="wish-result" data-i="'+i+'">'+img+'<span><span class="wr-t">'+esc(m.title)+'</span> <span class="wr-y">'+y+'</span></span></button>';
+      }).join('')||'<p class="wr-y">No TMDB matches.</p>';
+      Array.prototype.forEach.call(results.querySelectorAll('.wish-result'),function(btn){
+        btn.addEventListener('click',function(){
+          var m=list[+btn.getAttribute('data-i')];
+          window.__wishSel={title:m.title,year:parseInt((m.release_date||'').slice(0,4),10)||null,
+            poster:m.poster_path?'https://image.tmdb.org/t/p/w500'+m.poster_path:'',
+            backdrop:m.backdrop_path?'https://image.tmdb.org/t/p/w780'+m.backdrop_path:'',
+            overview:m.overview||'',rating:(m.vote_average?Math.round(m.vote_average*10)/10:null)};
+          input.value=m.title;
+          if(window.__wishSel.year)document.getElementById('wish-year').value=window.__wishSel.year;
+          results.innerHTML='';
+        });
+      });
+    }).catch(function(){results.innerHTML='<p class="wr-y">TMDB search failed — check the token.</p>';tokenField.hidden=false;});
+  }
+})();
 
 /* ---------- export / import wishlist.json ---------- */
 document.getElementById('wish-export-btn').addEventListener('click',function(){
