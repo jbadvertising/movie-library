@@ -1274,6 +1274,14 @@ document.querySelector('.tabs').addEventListener('keydown',function(e){
 
 fetch('data.json').then(function(r){return r.json();}).then(function(d){
   MOVIES=d.movies||[]; WISHLIST=d.wishlist||[]; WISH_SEED=WISHLIST;
+  /* First GitHub load seeded localStorage from the empty embedded list
+     before data.json arrived; reseed once from data.json. */
+  try{
+    if(!window.localStorage.getItem(WISH_KEY+':seeded-v2')){
+      window.localStorage.removeItem(WISH_KEY);
+      window.localStorage.setItem(WISH_KEY+':seeded-v2','1');
+    }
+  }catch(e){}
   wishlist=loadWishlist();
   render(); renderWishlist();
 }).catch(function(e){ document.body.insertAdjacentHTML('beforeend','<p style="padding:1rem">Could not load data.json</p>'); });
