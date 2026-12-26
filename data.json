@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "movies": [
   {
    "title": "Beauty and the Beast (2017)",
@@ -18,7 +18,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -51,7 +51,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -84,7 +84,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": false
@@ -117,7 +117,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": false
@@ -150,7 +150,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -183,7 +183,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -282,7 +282,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -315,7 +315,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": false
@@ -348,7 +348,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": false
@@ -381,7 +381,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -414,7 +414,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": false
@@ -447,7 +447,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": false
@@ -480,7 +480,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -579,7 +579,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -612,7 +612,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -645,7 +645,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -678,7 +678,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -711,7 +711,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -744,7 +744,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -777,7 +777,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -810,7 +810,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -843,7 +843,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -1016,7 +1016,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -1049,7 +1049,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": false
@@ -1082,7 +1082,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": false
@@ -1115,7 +1115,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": false
@@ -1148,7 +1148,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -1181,7 +1181,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -1214,7 +1214,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -1247,7 +1247,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -1280,7 +1280,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -1313,7 +1313,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -1346,7 +1346,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": false
@@ -1379,7 +1379,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": false,
     "fandangoAol": false
@@ -1412,7 +1412,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": false,
     "fandangoAol": false
@@ -1445,7 +1445,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -1478,7 +1478,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -1511,7 +1511,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": false
@@ -1544,7 +1544,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -1577,7 +1577,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -1610,7 +1610,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -1676,7 +1676,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": false
@@ -1808,7 +1808,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": false
@@ -1841,7 +1841,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": false
@@ -1973,7 +1973,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -2039,7 +2039,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -2138,7 +2138,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -2171,7 +2171,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -2204,7 +2204,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -2237,7 +2237,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -2270,7 +2270,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -2303,7 +2303,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -2336,7 +2336,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -2369,7 +2369,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -2402,7 +2402,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -2435,7 +2435,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -2468,7 +2468,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -2501,7 +2501,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -2534,7 +2534,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -2600,7 +2600,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -2633,7 +2633,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": false
@@ -2666,7 +2666,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": false
@@ -2699,7 +2699,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": false
@@ -2732,7 +2732,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": false
@@ -2765,7 +2765,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -2798,7 +2798,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -2831,7 +2831,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -2932,7 +2932,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -2965,7 +2965,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": false
@@ -2998,7 +2998,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -3031,7 +3031,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -3097,7 +3097,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -3130,7 +3130,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -3163,7 +3163,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -3231,7 +3231,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": false
@@ -3264,7 +3264,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -3297,7 +3297,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -3398,7 +3398,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": false,
     "fandangoAol": false
@@ -3464,7 +3464,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -3740,7 +3740,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -3773,7 +3773,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -3911,7 +3911,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -3944,7 +3944,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": false
@@ -4187,7 +4187,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -4220,7 +4220,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -4253,7 +4253,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": false
@@ -4286,7 +4286,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": false
@@ -4319,7 +4319,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": false
@@ -4352,7 +4352,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -4420,7 +4420,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -4453,7 +4453,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
@@ -4486,7 +4486,7 @@
    ],
    "avail": {
     "amazon": false,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": true
