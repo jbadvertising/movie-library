@@ -4519,7 +4519,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": false
@@ -4554,7 +4554,7 @@
    ],
    "avail": {
     "amazon": true,
-    "youtube": false,
+    "youtube": true,
     "moviesanywhere": true,
     "fandango": true,
     "fandangoAol": false
