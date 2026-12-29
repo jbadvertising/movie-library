@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-29",
  "movies": [
   {
    "title": "Beauty and the Beast (2017)",
@@ -4500,6 +4500,76 @@
    "backdrop": "https://image.tmdb.org/t/p/w780/eVidMQ5eXDhRizo9ig1X4iWCDqe.jpg",
    "overview": "Capitol Policeman John Cale has just been denied his dream job with the Secret Service protecting President James Sawyer. Not wanting to let down his little girl with the news, he takes her on a tour of the White House, when the complex is overtaken by a heavily armed paramilitary group. Now, with the nation's government falling into chaos and time running out, it's up to Cale to save the president, his daughter, and the country.",
    "year": 2013,
+   "rating": 6.5
+  },
+  {
+   "title": "San Andreas",
+   "series": "San Andreas",
+   "platform": "Amazon Prime Video",
+   "family": "amazon",
+   "price": "",
+   "resolution": "4K",
+   "records": [
+    {
+     "platform": "Amazon Prime Video",
+     "price": "",
+     "date": "2026-12-28",
+     "resolution": "4K"
+    }
+   ],
+   "avail": {
+    "amazon": true,
+    "youtube": false,
+    "moviesanywhere": true,
+    "fandango": true,
+    "fandangoAol": false
+   },
+   "evidence": [
+    "Amazon bundle purchase $10 total paid with No-Rush rewards (Joshua, 2026-12-29); Fandango title page verified owned 4K, purchase history 2026-12-28 $0.00 (Movies Anywhere sync)"
+   ],
+   "missing": [],
+   "notes": [
+    "Bundle: $10 total for San Andreas + Rampage"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w500/2Gfjn962aaFSD6eST6QU3oLDZTo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/zcySy6dnSmyqiichtDgO7AEeZoq.jpg",
+   "overview": "In the aftermath of a massive earthquake in California, a rescue-chopper pilot makes a dangerous journey across the state in order to rescue his estranged daughter.",
+   "year": 2015,
+   "rating": 6.3
+  },
+  {
+   "title": "Rampage",
+   "series": "Rampage",
+   "platform": "Amazon Prime Video",
+   "family": "amazon",
+   "price": "",
+   "resolution": "HD",
+   "records": [
+    {
+     "platform": "Amazon Prime Video",
+     "price": "",
+     "date": "2026-12-28",
+     "resolution": "HD"
+    }
+   ],
+   "avail": {
+    "amazon": true,
+    "youtube": false,
+    "moviesanywhere": true,
+    "fandango": true,
+    "fandangoAol": false
+   },
+   "evidence": [
+    "Amazon bundle purchase $10 total paid with No-Rush rewards (Joshua, 2026-12-29); Fandango title page verified owned HD, purchase history 2026-12-28 $0.00 (Movies Anywhere sync)"
+   ],
+   "missing": [],
+   "notes": [
+    "Bundle: $10 total for San Andreas + Rampage"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w500/MGADip4thVSErP34FAAfzFBTZ5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/vm8mhrjk5nQ562UQ0KbUzi0yOHr.jpg",
+   "overview": "Primatologist Davis Okoye shares an unshakable bond with George, the extraordinarily intelligent, silverback gorilla who has been in his care since birth. But a rogue genetic experiment gone awry mutates this gentle ape into a raging creature of enormous size.",
+   "year": 2018,
    "rating": 6.5
   }
  ],
