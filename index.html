@@ -378,6 +378,8 @@ select.active{border-color:var(--accent);background-color:var(--surface2);font-w
   background:var(--surface);border:1px solid var(--line);border-radius:11px;
 }
 .avail-item .avail-name{font-weight:600;font-size:.92rem}
+a.avail-item{text-decoration:none;color:inherit}
+a.avail-item:hover,a.avail-item:focus-visible{border-color:var(--ink3)}
 .none-note{color:var(--ink2);font-size:.95rem;margin:0}
 table.records{width:100%;border-collapse:collapse;font-size:.93rem;table-layout:fixed}
 table.records th:nth-child(1){width:42%}
@@ -850,10 +852,20 @@ function openSheet(m){
   if(m.resolution)metaBits.push(esc(m.resolution));
   if(m.series)metaBits.push(esc(m.series)+' series');
 
+  var cleanTitle=m.title.replace(/\s*\(\d{4}\)\s*$/,'');
+  var q=encodeURIComponent(cleanTitle+(m.year?' '+m.year:''));
+  var availLinks={
+    amazon:'https://www.amazon.com/s?k='+q+'&i=instant-video',
+    youtube:'https://www.youtube.com/results?search_query='+q,
+    moviesanywhere:'https://moviesanywhere.com/search?query='+encodeURIComponent(cleanTitle),
+    fandango:'https://athome.fandango.com/content/browse/search?searchString='+encodeURIComponent(cleanTitle),
+    fandangoAol:'https://athome.fandango.com/content/browse/search?searchString='+encodeURIComponent(cleanTitle)
+  };
   var availItems=AVAIL_LABELS.filter(function(a){return m.avail[a[0]];})
     .map(function(a){
-      return '<span class="avail-item">'+logoTile(a[0],'lg')
-        +'<span class="avail-name">'+esc(a[1])+'</span></span>';
+      return '<a class="avail-item" href="'+availLinks[a[0]]+'" target="_blank" rel="noopener" '
+        +'aria-label="Open '+esc(cleanTitle)+' on '+esc(a[1])+'">'+logoTile(a[0],'lg')
+        +'<span class="avail-name">'+esc(a[1])+'</span></a>';
     }).join('');
 
   var records='';
