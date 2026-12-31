@@ -857,7 +857,7 @@ function openSheet(m){
   var availLinks={
     amazon:'https://www.amazon.com/s?k='+q+'&i=instant-video',
     youtube:'https://www.youtube.com/results?search_query='+q,
-    moviesanywhere:'https://moviesanywhere.com/search?query='+encodeURIComponent(cleanTitle),
+    moviesanywhere:'https://moviesanywhere.com/movie/'+cleanTitle.toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''),
     fandango:'https://athome.fandango.com/content/browse/search?searchString='+encodeURIComponent(cleanTitle),
     fandangoAol:'https://athome.fandango.com/content/browse/search?searchString='+encodeURIComponent(cleanTitle)
   };
