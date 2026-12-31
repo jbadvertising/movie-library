@@ -820,6 +820,23 @@ function familyOf(p){
   if(p.indexOf('vudu')>=0)return p.indexOf('aol')>=0?'vuduAol':'vudu';
   return '';
 }
+
+/* Back gesture/button closes the sheet instead of leaving the site:
+   opening pushes a history entry; popstate closes the sheet. */
+var sheetHistoryPushed=false;
+function pushSheetHistory(){
+  if(sheetHistoryPushed)return;
+  try{history.pushState({movieSheet:true},'');sheetHistoryPushed=true;}catch(e){}
+}
+window.addEventListener('popstate',function(){
+  if(overlay.classList.contains('open')){
+    sheetHistoryPushed=false;
+    overlay.classList.remove('open');
+    document.body.style.overflow='';
+    if(lastFocus&&document.contains(lastFocus))lastFocus.focus();
+  }
+});
+
 function openSheet(m){
   var hero = m.backdrop
     ? '<img class="backdrop" src="'+esc(m.backdrop)+'" alt="" onerror="this.remove()">'
@@ -900,12 +917,14 @@ function openSheet(m){
     +records+kv+evidence+notes
     +'</div>';
   overlay.classList.add('open');
+  pushSheetHistory();
   document.body.style.overflow='hidden';
   sheet.scrollTop=0;
   document.getElementById('close-btn').addEventListener('click',closeSheet);
   document.getElementById('close-btn').focus();
 }
 function closeSheet(){
+  if(sheetHistoryPushed){history.back();return;}
   overlay.classList.remove('open');
   document.body.style.overflow='';
   if(lastFocus&&document.contains(lastFocus))lastFocus.focus();
@@ -1110,6 +1129,7 @@ function openWishSheet(w,i){
     +'<div class="sheet-remove-row"><button class="wish-btn danger" id="wish-sheet-remove" type="button">Remove from wishlist</button></div>'
     +'</div>';
   overlay.classList.add('open');
+  pushSheetHistory();
   document.body.style.overflow='hidden';
   sheet.scrollTop=0;
   document.getElementById('close-btn').addEventListener('click',closeSheet);
