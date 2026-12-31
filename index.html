@@ -795,7 +795,11 @@ function clearAll(){
   document.getElementById('f-sort').value='title';
   render();
 }
-['q'].concat(FILTER_IDS,['f-sort']).forEach(function(id){
+/* Search renders on 'input' only: a 'change' render on blur would rebuild
+   the grid between mousedown and mouseup when clicking a card, eating
+   the first click after typing. */
+document.getElementById('q').addEventListener('input',render);
+FILTER_IDS.concat(['f-sort']).forEach(function(id){
   document.getElementById(id).addEventListener('input',render);
   document.getElementById(id).addEventListener('change',render);
 });
