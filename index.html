@@ -826,7 +826,7 @@ function familyOf(p){
 var sheetHistoryPushed=false;
 function pushSheetHistory(){
   if(sheetHistoryPushed)return;
-  try{history.pushState({movieSheet:true},'');sheetHistoryPushed=true;}catch(e){}
+  try{history.pushState({movieSheet:true},'',location.pathname+location.search+'#movie');sheetHistoryPushed=true;}catch(e){try{location.hash='movie';sheetHistoryPushed=true;}catch(e2){}}
 }
 window.addEventListener('popstate',function(){
   if(overlay.classList.contains('open')){
