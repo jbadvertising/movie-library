@@ -597,7 +597,7 @@ function recordDate(m){
   m.records.forEach(function(r){var t=Date.parse(r.date);if(!isNaN(t)&&(best===null||t>best))best=t;});
   return best;
 }
-MOVIES.forEach(function(m,i){m._i=i;m._date=recordDate(m);m._price=priceNum(m.price);});
+function indexMovies(){MOVIES.forEach(function(m,i){m._i=i;m._date=recordDate(m);m._price=priceNum(m.price);});}
 
 /* "Available on" always includes the platform a title was purchased on, even
    if that availability column is blank in the sheet — it was previously only
@@ -614,11 +614,11 @@ function purchasedAvailKey(platform){
   if(p.indexOf('movies anywhere')>=0)return 'moviesanywhere';
   return '';
 }
-MOVIES.forEach(function(m){
+function applyPurchasedAvail(){MOVIES.forEach(function(m){
   if(m.missing&&m.missing.length)return;
   var key=purchasedAvailKey(m.platform);
   if(key)m.avail[key]=true;
-});
+});}
 
 /* An icon mark on its tile. size: '' | 'sm' | 'lg'. */
 function logoTile(key,size){
@@ -636,7 +636,7 @@ function logoTile(key,size){
 }
 
 /* ---------- masthead platform rail (also acts as the purchased-on filter) ---------- */
-(function(){
+function buildMasthead(){
   var seriesSeen={};
   MOVIES.forEach(function(m){
     if(m.series)seriesSeen[m.series.toLowerCase()]=1;
@@ -654,6 +654,7 @@ function logoTile(key,size){
       +'<span class="chip-name">'+esc(f.name)+'</span></button>';
   });
   document.getElementById('stats').innerHTML=html;
+  if(buildMasthead._wired)return; buildMasthead._wired=true;
   document.getElementById('stats').addEventListener('click',function(e){
     var chip=e.target.closest('.plat-chip'); if(!chip)return;
     var sel=document.getElementById(chip.getAttribute('data-filter'));
@@ -661,7 +662,7 @@ function logoTile(key,size){
     sel.value=(sel.value===val)?'':val;   /* tap again to clear */
     render();
   });
-})();
+}
 
 /* ---------- filter options ---------- */
 function fillSelect(id, allLabel, values){
@@ -669,7 +670,7 @@ function fillSelect(id, allLabel, values){
   sel.innerHTML='<option value="">'+esc(allLabel)+'</option>'+values.map(function(v){
     return '<option value="'+esc(v[0])+'">'+esc(v[1])+'</option>';}).join('');
 }
-(function(){
+function buildFilters(){
   var series=[], seen={};
   MOVIES.forEach(function(m){
     if(m.series&&!seen[m.series.toLowerCase()]){seen[m.series.toLowerCase()]=1;series.push(m.series);}
@@ -692,7 +693,7 @@ function fillSelect(id, allLabel, values){
   fillSelect('f-res','Resolution: all',
     resValues.map(function(r){return [r,'Resolution: '+r];})
       .concat([['__none','Resolution: not recorded']]));
-})();
+}
 
 /* ---------- grid ---------- */
 var grid=document.getElementById('grid');
@@ -1341,6 +1342,7 @@ fetch('data.json').then(function(r){return r.json();}).then(function(d){
     }
   }catch(e){}
   wishlist=loadWishlist();
+  indexMovies(); applyPurchasedAvail(); buildMasthead(); buildFilters();
   render(); renderWishlist();
 }).catch(function(e){ document.body.insertAdjacentHTML('beforeend','<p style="padding:1rem">Could not load data.json</p>'); });
 </script>
